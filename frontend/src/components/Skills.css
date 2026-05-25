@@ -1,0 +1,105 @@
+.skills {
+  background: var(--bg-primary);
+  position: relative;
+}
+
+.skills__header {
+  margin-bottom: 64px;
+}
+
+/* ── Skill Bars ── */
+.skills__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  margin-bottom: 64px;
+}
+
+.skill-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.skill-bar__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.skill-bar__name {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.skill-bar__level {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  font-family: var(--font-display);
+}
+
+.skill-bar__track {
+  height: 6px;
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.skill-bar__fill {
+  height: 100%;
+  width: 0;
+  border-radius: 4px;
+  background: linear-gradient(90deg, var(--skill-color), color-mix(in srgb, var(--skill-color) 60%, #ffffff));
+  box-shadow: 0 0 12px color-mix(in srgb, var(--skill-color) 50%, transparent);
+  animation: skill-grow 1.2s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+@keyframes skill-grow {
+  to { width: var(--skill-width); }
+}
+
+/* ── Tools ── */
+.skills__tools {
+  border-top: 1px solid var(--glass-border);
+  padding-top: 48px;
+}
+
+.skills__tools-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 24px;
+}
+
+.skills__tools-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skills__tool {
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  cursor: default;
+  transition: var(--transition-fast);
+}
+
+.skills__tool:hover {
+  background: var(--accent-cyan-dim);
+  border-color: rgba(0, 245, 255, 0.3);
+  color: var(--accent-cyan);
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .skills__grid {
+    grid-template-columns: 1fr;
+  }
+}
