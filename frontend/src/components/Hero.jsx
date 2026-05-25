@@ -96,7 +96,8 @@ export default function Hero() {
       <div className="hero__orb hero__orb--purple" aria-hidden="true" />
 
       {/* ── Content ── */}
-      <div className="container hero__content">
+      <div className="container">
+        <div className="hero__content">
         {/* Badge */}
         <div className="hero__badge">
           <span className="hero__badge-dot" />
@@ -106,7 +107,6 @@ export default function Hero() {
         {/* Name */}
         <h1 className="hero__name">
           <span className="hero__name-first">Pramit</span>
-          <br />
           <span className="hero__name-last gradient-text">Kulkarni</span>
         </h1>
 
@@ -161,6 +161,7 @@ export default function Hero() {
               <span className="hero__stat-label">{stat.label}</span>
             </div>
           ))}
+        </div>
         </div>
       </div>
 

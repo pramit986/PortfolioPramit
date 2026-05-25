@@ -5,7 +5,8 @@
   height: 100vh;
   min-height: 700px;
   display: flex;
-  align-items: center;
+  align-items: flex-start;
+  padding-top: 110px;
   overflow: hidden;
 }
 
@@ -28,28 +29,22 @@
 }
 
 .hero__overlay--radial {
-  background: radial-gradient(
-    ellipse 80% 60% at 50% 50%,
-    rgba(8, 8, 16, 0.55) 0%,
-    rgba(8, 8, 16, 0.85) 100%
-  );
+  background: radial-gradient(ellipse 80% 60% at 50% 50%,
+      rgba(8, 8, 16, 0.55) 0%,
+      rgba(8, 8, 16, 0.85) 100%);
 }
 
 .hero__overlay--top {
-  background: linear-gradient(
-    to bottom,
-    rgba(8, 8, 16, 0.7) 0%,
-    transparent 30%
-  );
+  background: linear-gradient(to bottom,
+      rgba(8, 8, 16, 0.7) 0%,
+      transparent 30%);
 }
 
 .hero__overlay--bottom {
-  background: linear-gradient(
-    to top,
-    rgba(8, 8, 16, 1) 0%,
-    rgba(8, 8, 16, 0.4) 30%,
-    transparent 60%
-  );
+  background: linear-gradient(to top,
+      rgba(8, 8, 16, 1) 0%,
+      rgba(8, 8, 16, 0.4) 30%,
+      transparent 60%);
 }
 
 /* ── Particles ── */
@@ -108,10 +103,16 @@
 }
 
 /* ── Content ── */
+.hero .container {
+  margin-left: 0;
+  padding-left: 80px;
+}
+
 .hero__content {
   position: relative;
   z-index: 10;
   animation: fade-in-up 1s ease both;
+  max-width: 640px;
 }
 
 /* Badge */
@@ -141,10 +142,10 @@
 
 /* Name */
 .hero__name {
-  font-size: clamp(4rem, 10vw, 9rem);
+  font-size: clamp(2.8rem, 6vw, 5.5rem);
   font-weight: 700;
-  line-height: 0.95;
-  letter-spacing: -0.04em;
+  line-height: 1;
+  letter-spacing: -0.03em;
   margin-bottom: 24px;
   animation: fade-in-up 1s ease 0.2s both;
 }
@@ -152,6 +153,7 @@
 .hero__name-first {
   color: var(--text-primary);
   display: block;
+  margin-bottom: 0;
 }
 
 .hero__name-last {
@@ -315,7 +317,7 @@
 /* Responsive */
 @media (max-width: 768px) {
   .hero__name {
-    font-size: clamp(3rem, 14vw, 5rem);
+    font-size: clamp(2.2rem, 10vw, 3.5rem);
   }
 
   .hero__stats {

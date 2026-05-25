@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { Menu, X, Zap } from 'lucide-react';
+import { Menu, X, Zap, Github, Linkedin, Instagram } from 'lucide-react';
 import './Navbar.css';
 
 const navLinks = [
@@ -63,6 +63,37 @@ export default function Navbar() {
           ))}
         </ul>
 
+        {/* Social Icons */}
+        <div className="navbar__socials">
+          <a
+            href="https://github.com/pramit986"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="navbar__social-link"
+            aria-label="GitHub"
+          >
+            <Github size={18} />
+          </a>
+          <a
+            href="https://www.linkedin.com/in/pramit-k-431129381"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="navbar__social-link"
+            aria-label="LinkedIn"
+          >
+            <Linkedin size={18} />
+          </a>
+          <a
+            href="https://instagram.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="navbar__social-link"
+            aria-label="Instagram"
+          >
+            <Instagram size={18} />
+          </a>
+        </div>
+
         {/* CTA */}
         <a
           href="#contact"
@@ -96,6 +127,36 @@ export default function Navbar() {
             {link.label}
           </a>
         ))}
+        {/* Mobile Socials */}
+        <div className="navbar__mobile-socials">
+          <a
+            href="https://github.com/pramit986"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="navbar__social-link"
+            aria-label="GitHub"
+          >
+            <Github size={20} />
+          </a>
+          <a
+            href="https://www.linkedin.com/in/pramit-k-431129381"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="navbar__social-link"
+            aria-label="LinkedIn"
+          >
+            <Linkedin size={20} />
+          </a>
+          <a
+            href="https://instagram.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="navbar__social-link"
+            aria-label="Instagram"
+          >
+            <Instagram size={20} />
+          </a>
+        </div>
         <a
           href="#contact"
           className="btn-primary"
